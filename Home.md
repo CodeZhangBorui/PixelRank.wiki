@@ -8,7 +8,3 @@ Fuel competition and encourage player engagement on your Minecraft server with P
 - Block Placement
 - Online Time (Minutes)
 - Deaths *Not enabled by default*
-
-### Get Started
-
-- [Install]
