@@ -1,5 +1,5 @@
-[Home](https://github.com/CodeZhangBorui/PixelRank/wiki)
+### [Home](https://github.com/CodeZhangBorui/PixelRank/wiki)
 
-[Install](https://github.com/CodeZhangBorui/PixelRank/wiki/Install) - Get Started
+### [Install](https://github.com/CodeZhangBorui/PixelRank/wiki/Install) - Get Started
 
-[Configuration](https://github.com/CodeZhangBorui/PixelRank/wiki/Configuration)
+### [Configuration](https://github.com/CodeZhangBorui/PixelRank/wiki/Configuration)
